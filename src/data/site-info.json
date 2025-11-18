@@ -1,0 +1,35 @@
+{
+  "name": "Cozy Corner Coffee",
+  "tagline": "Your Daily Dose of Happiness",
+  "description": "A warm, inviting coffee shop serving premium coffee, tea, and fresh pastries in the heart of the city.",
+  "contact": {
+    "phone": "+1 (555) 123-4567",
+    "email": "hello@cozycornercoffee.com",
+    "address": "123 Main Street, Downtown, City 12345"
+  },
+  "location": {
+    "address": "123 Main Street, Downtown, City 12345",
+    "latitude": 40.7128,
+    "longitude": -74.0060,
+    "googleMapsUrl": "https://maps.google.com/?q=123+Main+Street+Downtown+City+12345"
+  },
+  "hours": {
+    "monday": "6:30 AM - 8:00 PM",
+    "tuesday": "6:30 AM - 8:00 PM",
+    "wednesday": "6:30 AM - 8:00 PM",
+    "thursday": "6:30 AM - 8:00 PM",
+    "friday": "6:30 AM - 9:00 PM",
+    "saturday": "7:00 AM - 9:00 PM",
+    "sunday": "7:00 AM - 7:00 PM"
+  },
+  "social": {
+    "instagram": "https://instagram.com/cozycornercoffee",
+    "facebook": "https://facebook.com/cozycornercoffee",
+    "twitter": "https://twitter.com/cozycornercoffee"
+  },
+  "seo": {
+    "title": "Cozy Corner Coffee - Premium Coffee & Pastries",
+    "description": "Visit Cozy Corner Coffee for the best coffee, tea, and fresh pastries in town. Located in downtown, we're your perfect morning stop.",
+    "keywords": "coffee shop, cafe, espresso, latte, pastries, breakfast, downtown coffee"
+  }
+}

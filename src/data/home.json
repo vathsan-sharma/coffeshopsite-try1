@@ -1,0 +1,32 @@
+{
+  "heroTitle": "Welcome to Cozy Corner Coffee",
+  "heroSubtitle": "Your perfect cup awaits in our warm, inviting space",
+  "heroImage": "/images/maxresdefault.jpg",
+  "featuredTitle": "Featured Favorites",
+  "featuredItems": [
+    {
+      "name": "Signature Cappuccino",
+      "description": "Our award-winning cappuccino with beautiful latte art",
+      "image": "/images/featured/cappuccino.jpg",
+      "link": "/menu"
+    },
+    {
+      "name": "Fresh Croissants",
+      "description": "Buttery, flaky croissants baked fresh every morning",
+      "image": "/images/featured/croissant.jpg",
+      "link": "/menu"
+    },
+    {
+      "name": "Seasonal Special",
+      "description": "Try our limited-time pumpkin spice latte",
+      "image": "/images/featured/pumpkin-spice.jpg",
+      "link": "/menu"
+    }
+  ],
+  "todaysSpecial": {
+    "title": "Today's Special",
+    "description": "Iced Vanilla Latte with a shot of caramel",
+    "price": "$5.50",
+    "image": "/images/special/iced-vanilla-latte.jpg"
+  }
+}

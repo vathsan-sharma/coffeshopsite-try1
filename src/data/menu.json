@@ -1,0 +1,156 @@
+{
+  "categories": [
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "description": "Handcrafted coffee beverages made with premium beans"
+    },
+    {
+      "id": "tea",
+      "name": "Tea",
+      "description": "Selection of fine teas from around the world"
+    },
+    {
+      "id": "pastries",
+      "name": "Pastries",
+      "description": "Freshly baked goods daily"
+    },
+    {
+      "id": "seasonal",
+      "name": "Seasonal",
+      "description": "Limited time seasonal offerings"
+    }
+  ],
+  "items": [
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "category": "coffee",
+      "price": 3.50,
+      "description": "Rich, bold shot of our signature espresso blend",
+      "image": "/images/menu/espresso.jpg",
+      "tags": ["classic", "strong"],
+      "seasonal": false
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino",
+      "category": "coffee",
+      "price": 4.50,
+      "description": "Espresso with steamed milk foam art",
+      "image": "/images/menu/cappuccino.jpg",
+      "tags": ["classic", "popular"],
+      "seasonal": false
+    },
+    {
+      "id": "latte",
+      "name": "Caffe Latte",
+      "category": "coffee",
+      "price": 5.00,
+      "description": "Smooth espresso with steamed milk",
+      "image": "/images/menu/latte.jpg",
+      "tags": ["classic", "popular"],
+      "seasonal": false
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "category": "coffee",
+      "price": 3.75,
+      "description": "Espresso diluted with hot water",
+      "image": "/images/menu/americano.jpg",
+      "tags": ["classic"],
+      "seasonal": false
+    },
+    {
+      "id": "mocha",
+      "name": "Caffe Mocha",
+      "category": "coffee",
+      "price": 5.50,
+      "description": "Espresso with chocolate and steamed milk",
+      "image": "/images/menu/mocha.jpg",
+      "tags": ["sweet", "popular"],
+      "seasonal": false
+    },
+    {
+      "id": "earl-grey",
+      "name": "Earl Grey",
+      "category": "tea",
+      "price": 3.50,
+      "description": "Classic black tea with bergamot",
+      "image": "/images/menu/earl-grey.jpg",
+      "tags": ["classic", "black"],
+      "seasonal": false
+    },
+    {
+      "id": "green-tea",
+      "name": "Green Tea",
+      "category": "tea",
+      "price": 3.25,
+      "description": "Premium Japanese green tea",
+      "image": "/images/menu/green-tea.jpg",
+      "tags": ["classic", "green"],
+      "seasonal": false
+    },
+    {
+      "id": "chai-latte",
+      "name": "Chai Latte",
+      "category": "tea",
+      "price": 4.75,
+      "description": "Spiced tea with steamed milk",
+      "image": "/images/menu/chai-latte.jpg",
+      "tags": ["spiced", "popular"],
+      "seasonal": false
+    },
+    {
+      "id": "croissant",
+      "name": "Butter Croissant",
+      "category": "pastries",
+      "price": 4.00,
+      "description": "Flaky buttery croissant baked fresh daily",
+      "image": "/images/menu/croissant.jpg",
+      "tags": ["classic", "bakery"],
+      "seasonal": false
+    },
+    {
+      "id": "muffin",
+      "name": "Blueberry Muffin",
+      "category": "pastries",
+      "price": 3.75,
+      "description": "Fresh blueberry muffin with crumb topping",
+      "image": "/images/menu/muffin.jpg",
+      "tags": ["bakery", "sweet"],
+      "seasonal": false
+    },
+    {
+      "id": "scone",
+      "name": "Cream Scone",
+      "category": "pastries",
+      "price": 3.50,
+      "description": "Traditional cream scone with jam",
+      "image": "/images/menu/scone.jpg",
+      "tags": ["bakery", "classic"],
+      "seasonal": false
+    },
+    {
+      "id": "pumpkin-spice-latte",
+      "name": "Pumpkin Spice Latte",
+      "category": "seasonal",
+      "price": 6.00,
+      "description": "Fall favorite with pumpkin and spices",
+      "image": "/images/menu/pumpkin-spice-latte.jpg",
+      "tags": ["seasonal", "sweet", "popular"],
+      "seasonal": true
+    },
+    {
+      "id": "peppermint-mocha",
+      "name": "Peppermint Mocha",
+      "category": "seasonal",
+      "price": 6.25,
+      "description": "Holiday special with peppermint and chocolate",
+      "image": "/images/menu/peppermint-mocha.jpg",
+      "tags": ["seasonal", "sweet", "holiday"],
+      "seasonal": true
+    }
+  ]
+}
